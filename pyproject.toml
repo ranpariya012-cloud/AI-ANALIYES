@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datamind-ai"
+version = "1.0.0"
+description = "Production-grade, local-first, free-to-use AI-powered data analytics and business intelligence platform."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+dependencies = [
+    "streamlit>=1.57.0",
+    "pandas>=2.2.0",
+    "polars>=1.0.0",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "statsmodels>=0.14.2",
+    "scikit-learn>=1.5.0",
+    "plotly>=5.22.0",
+    "duckdb>=1.0.0",
+    "sqlalchemy>=2.0.30",
+    "openpyxl>=3.1.2",
+    "pyarrow>=16.0.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.2.0",
+    "fpdf2>=2.7.9",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "kaleido>=0.2.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
